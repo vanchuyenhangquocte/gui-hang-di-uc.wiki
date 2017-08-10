@@ -4,7 +4,7 @@
 
 Hiện nay công ty chúng tôi cung cấp dịch vụ vận chuyển hàng hóa theo 2 hình thức đường hàng không hoặc đường biển, đều tiện lợi và nhanh chóng đối với bất kì loại hàng hóa nào. Quý khách có thể gửi các loại giấy tờ, chứng từ, bưu phẩm, hành lí cá nhân hoăc hàng hóa kinh doanh,…chúng tôi luôn sẵn sàng đáp ứng theo yêu cầu của quý khách.
 
-`![cong ty van chuyen hang gui di uc Long Hung Phat](https://longhungphat.com/images/slider/slide_s471.png)`
+![cong ty van chuyen hang gui di uc Long Hung Phat](https://longhungphat.com/images/slider/slide_s471.png)
 
 Với hệ thống nhận và chuyển hàng được vận hành theo quy trình chặt chẽ, chúng tôi đảm bảo rằng hàng hóa, bưu phẩm của quý khách sẽ được vận chuyển qua Úc trong thời gian nhanh nhất và đúng hẹn nhất. Đặc biệt, quý khách còn được tư vấn miễn phí 24/7 để có thể hiểu rõ hơn về dịch vụ cũng như những lợi ích mà quý khách nhận được khi sử dụng dịch vụ gửi hàng đi úc của chúng tôi.
 
