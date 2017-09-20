@@ -2,7 +2,7 @@
 
 Gửi hàng hóa quốc tế Long Hưng Phát là hoạt động chủ đạo của Công ty không chỉ tại Hà Nội và Sài Gòn mà trên toàn lãnh thổ Việt Nam.
 
->>> Xem thêm: [https://longhungphat.com/tin-tuc-su-kien/666/Van-chuyen-hang-noi-that-di-nuoc-ngoai-gia-re/](Gửi bàn ghế đi mỹ)
+>>> Xem thêm: [Gửi bàn ghế đi mỹ](https://longhungphat.com/tin-tuc-su-kien/666/Van-chuyen-hang-noi-that-di-nuoc-ngoai-gia-re/)
 
 Chúng tôi tổ chức các hoạt động Gửi hàng hóa quốc tế nhằm phục vụ nhu cầu của đông đảo khách hàng Việt Nam và các đối tác nước ngoài đang sống và làm việc tại Việt Nam với các dịch vụ tối ưu nhất.
 
@@ -23,7 +23,7 @@ Chuyển đường biển
 
 **Công ty chúng tôi hỗ trợ doanh nghiệp Gửi hàng hóa quốc tế:**
 
->>> [http://longhungphat.com.vn/tin-tuc/gui-hang-di-my-nhanh-hay-cham/vn](Gửi hàng đi Mỹ cấp tốc)
+>>> [Gửi hàng đi Mỹ cấp tốc](http://longhungphat.com.vn/tin-tuc/gui-hang-di-my-nhanh-hay-cham/vn)
 
 Chứng từ, hồ sơ du học, hồ sơ lao động, hồ sơ xin visa, ..…
 •    Hàng mẫu (hàng thực phẩm, hàng mỹ phẩm,may mặc, gỗ, vải,…)
