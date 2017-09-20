@@ -1,6 +1,6 @@
 Úc là một trong những quốc gia có nền kinh tế cũng như tốc độ phát triển hàng đầu thế giới, bởi vậy mà các dịch vụ gửi hàng hóa đến Úc cũng rất được ưa chuộng. Nhận thấy nhu cầu của người Việt Nam trong việc gửi hàng đi úc ngày càng cao, Long Hưng Phát tự tin cung cấp cho quý khách hàng dịch vụ gửi hàng đi úc với chất lượng đi đầu trong ngành vận chuyển của chúng tôi.
 
->>> Xem thêm: [công ty Long Hưng Phát vận chuyển hàng đi Úc](https://longhungphat.com/tin-tuc-su-kien/626/Cong-ty-chuyen-gui-do-di-My,-Uc,-Canada,-New-Zealaad.!/)
+>>> Xem thêm: [công ty Long Hưng Phát vận chuyển hàng đi Úc](https://longhungphat.com/tin-tuc-su-kien/661/Cong-ty-van-chuyen-gui-hang-di-My-Uc-Canada-voi-cuoc-phi-tiet-kiem/)
 
 Hiện nay công ty chúng tôi cung cấp dịch vụ vận chuyển hàng hóa theo 2 hình thức đường hàng không hoặc đường biển, đều tiện lợi và nhanh chóng đối với bất kì loại hàng hóa nào. Quý khách có thể gửi các loại giấy tờ, chứng từ, bưu phẩm, hành lí cá nhân hoăc hàng hóa kinh doanh,…chúng tôi luôn sẵn sàng đáp ứng theo yêu cầu của quý khách.
 
